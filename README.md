@@ -7,7 +7,7 @@
   Building hardware and software that solves real problems for Indian farmers and rural communities.
 </p>
 
-[![YouTube](https://img.shields.io/badge/EC_Simplified-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@ec-simplified)
+[![YouTube](https://img.shields.io/badge/EC_Simplified-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ECSimplifiedKannada)
 [![GitHub followers](https://img.shields.io/github/followers/maruthirm333-prog?style=for-the-badge&logo=github)](https://github.com/maruthirm333-prog)
 
 </div>
