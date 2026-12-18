@@ -86,6 +86,20 @@ Building hardware for Indian farmers — validated with real farmers in Hassan d
 
 ---
 
+## 🛠️ PROTO X
+
+An engineering project platform in Hassan, Karnataka that turns project ideas into working hardware and software.
+
+🌐 [protox-engineering.netlify.app](https://protox-engineering.netlify.app/)
+
+[FabricGuard AI](https://github.com/maruthirm333-prog/protox-fabricguard-ai) · [Energy Monitor](https://github.com/maruthirm333-prog/protox-energy-monitor) · [Smart Clean Board](https://github.com/maruthirm333-prog/protox-smart-clean-board) · [Floor Cleaner](https://github.com/maruthirm333-prog/protox-floor-cleaner) · [Leaf Shredder](https://github.com/maruthirm333-prog/protox-mini-leaf-shredder) · [Solar Grass Cutter](https://github.com/maruthirm333-prog/solar-grass-cutter) · [Smart Blind Stick](https://github.com/maruthirm333-prog/smart-blind-stick) · [Multi-Liquid Dispenser](https://github.com/maruthirm333-prog/protox-multi-liquid-dispenser) · [Mini Project Ideas](https://github.com/maruthirm333-prog/protox-mini-project-ideas) · [Website](https://github.com/maruthirm333-prog/protox-website)
+
+*Some of these are still in the design or documentation stage. Each README states its status.*
+
+**More:** [MachineGuard AI](https://maruthirm333-prog.github.io/machineguard-ai/) · [Yogya](https://github.com/maruthirm333-prog/yogya) · [MONY](https://github.com/maruthirm333-prog/mony)
+
+---
+
 ## 📡 ESP32 Zero to Pro
 
 18+ projects — from LED blink to LoRa field sensors. All public, all documented, all wired and tested.
@@ -96,7 +110,7 @@ Building hardware for Indian farmers — validated with real farmers in Hassan d
 
 ## 🎬 EC Simplified
 
-Teaching electronics and robotics for absolute beginners on YouTube.
+Teaching electronics and robotics in Kannada for absolute beginners on YouTube.
 
 → **[ec-simplified](https://github.com/maruthirm333-prog/ec-simplified)**
 
